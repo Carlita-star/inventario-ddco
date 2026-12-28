@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inventario de bienes tecnológicos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="lateral">
+    <div class="marca">
+      <strong>Inventario</strong>
+      <span>Bienes tecnológicos</span>
+    </div>
+    <nav id="menu">
+      <button data-vista="resumen" class="activo">Resumen</button>
+      <button data-vista="bienes">Bienes</button>
+      <button data-vista="custodios">Custodios</button>
+    </nav>
+    <a class="exportar" href="/api/exportar">Descargar Excel</a>
+  </aside>
+
+  <main id="contenido" tabindex="-1"></main>
+
+  <div id="capa" class="capa" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+      <header><h2 id="modal-titulo"></h2><button class="cerrar" id="modal-cerrar" aria-label="Cerrar">×</button></header>
+      <div id="modal-cuerpo"></div>
+      <footer>
+        <p id="modal-error" class="error-general" role="alert"></p>
+        <button class="boton secundario" id="modal-cancelar">Cancelar</button>
+        <button class="boton" id="modal-guardar">Guardar</button>
+      </footer>
+    </div>
+  </div>
+  <div id="avisos" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

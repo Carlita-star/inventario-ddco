@@ -1,0 +1,1 @@
+Copia en esta carpeta tu archivo Inventarios_de_bienes_Tecnologicos_DDCO.xlsm y ejecuta: npm run importar

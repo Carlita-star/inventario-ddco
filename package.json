@@ -1,0 +1,15 @@
+{
+  "name": "inventario-ddco",
+  "version": "1.0.0",
+  "description": "Sistema de inventario de bienes tecnológicos (altas, bajas y cambios) - migración del Excel/VBA",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "importar": "node scripts/importar-xlsm.js datos/Inventarios_de_bienes_Tecnologicos_DDCO.xlsm"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.5.0",
+    "express": "^4.21.0",
+    "xlsx": "^0.18.5"
+  }
+}
